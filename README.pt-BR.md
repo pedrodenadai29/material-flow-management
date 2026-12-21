@@ -8,6 +8,14 @@
 
 Aplicação web para acompanhar o fluxo interno de materiais, registrar divergências e monitorar indicadores operacionais do HUB.
 
+## Como localizar uma divergência de fluxo?
+
+1. Carregue a planilha XLSX e selecione o setor na visão diária. Localize o material e a operação do roteiro em que a diferença foi observada.
+2. Registre a divergência e consulte os ajustes no histórico. Confira o mesmo recorte na visão acumulada para investigar recorrências.
+3. O painel diário orienta a conferência do turno. O acumulado e a trilha de auditoria ajudam a explicar quando o saldo mudou.
+
+**Para explorar o código** · [index.html](index.html)
+
 ## Demonstração visual
 
 ![Prévia real da aplicação](docs/demo-preview.jpg)
