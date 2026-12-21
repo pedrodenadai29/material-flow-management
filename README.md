@@ -6,6 +6,14 @@
 
 Local web application for internal material flow monitoring, discrepancy reporting and operational hub management.
 
+## How do I trace a material discrepancy?
+
+1. Load the XLSX workbook and select a department in the daily view. Identify the material and routing operation where the difference appeared.
+2. Record the discrepancy and inspect the adjustment history. Check the same scope in the cumulative view for recurring differences.
+3. The daily view supports shift checks. The cumulative view and audit trail help explain when the balance changed.
+
+**Explore the code** · [index.html](index.html)
+
 ## Features
 
 - Daily dashboard and cumulative management view.
@@ -40,4 +48,4 @@ Local browser storage is limited to its origin and profile. There is no identifi
 
 [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
